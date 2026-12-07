@@ -1,9 +1,9 @@
 # office-joke-off
 
-Our office calendar has so many meetings about focus time that I now schedule my actual work as a recurring out-of-office.
+[![make.fun](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/yangzihao-makefun/office-joke-off/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/yangzihao-makefun/office-joke-off/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-Bounty: https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87
+A make.fun bounty entry for [u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87).
 
-![badge](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)
-![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/yangzihao-makefun/office-joke-off/rank.svg)
-![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/yangzihao-makefun/office-joke-off/reward.svg)
+Run: `python3 main.py`
